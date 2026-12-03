@@ -14,6 +14,7 @@ const r = "19.2.8", e = "https://esm.sh", s = "https://assets.ferry.rsvp", i = `
   exactImports: {
     // --- esm.sh: React singleton + React-dependent (react peer via ?deps=) ---
     "@esm.sh/react": `${e}/react@${r}`,
+    "@esm.sh/react-dom": `${e}/react-dom@${r}`,
     "@esm.sh/react-dom/client": `${e}/react-dom@${r}/client`,
     "@esm.sh/react-router": `${e}/react-router@7.8.2?deps=react@${r}`,
     "@esm.sh/react-router-dom": `${e}/react-router-dom@7.8.2?deps=react@${r},react-dom@${r}`,
