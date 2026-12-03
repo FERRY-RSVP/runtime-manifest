@@ -1,9 +1,10 @@
-// Golden parity target for the PRODUCTION import map (56 entries). Derived
+// Golden parity target for the PRODUCTION import map (57 entries). Derived
 // from the original web-static importmap.js (bundle=all removed; web--less
 // booking/tickets aliases dropped), then every esm.sh entry version-pinned
 // on 2026-07-26 to the version esm.sh served as "latest".
 export const expectedImportMap: Record<string, string> = {
   "@esm.sh/react": "https://esm.sh/react@19.2.8",
+  "@esm.sh/react-dom": "https://esm.sh/react-dom@19.2.8",
   "@esm.sh/zustand": "https://esm.sh/zustand@5.0.14?deps=react@19.2.8",
   "@esm.sh/luxon": "https://esm.sh/luxon@3.7.2",
   "@esm.sh/react-dom/client": "https://esm.sh/react-dom@19.2.8/client",

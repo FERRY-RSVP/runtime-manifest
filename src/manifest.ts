@@ -29,6 +29,7 @@ export const manifest = defineManifest({
   exactImports: {
     // --- esm.sh: React singleton + React-dependent (react peer via ?deps=) ---
     "@esm.sh/react": `${ESM}/react@${REACT}`,
+    "@esm.sh/react-dom": `${ESM}/react-dom@${REACT}`,
     "@esm.sh/react-dom/client": `${ESM}/react-dom@${REACT}/client`,
     "@esm.sh/react-router": `${ESM}/react-router@7.8.2?deps=react@${REACT}`,
     "@esm.sh/react-router-dom": `${ESM}/react-router-dom@7.8.2?deps=react@${REACT},react-dom@${REACT}`,
