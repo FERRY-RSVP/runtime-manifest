@@ -1,6 +1,6 @@
 import { defineManifest as l } from "@rmc-toolkit/core";
 import { createExternalMatcher as x, createImportMap as j } from "@rmc-toolkit/core";
-const r = "19.2.8", e = "https://esm.sh", s = "https://assets.ferry.rsvp", i = `${s}/web-pages`, t = "https://assets.staging.ferry.rsvp", n = `${t}/web-pages`, h = l({
+const r = "19.2.8", e = "https://esm.sh", s = "https://assets.ferry.rsvp", i = `${s}/web-pages`, t = "https://assets.staging.ferry.rsvp", n = `${t}/web-pages`, v = l({
   namespace: "@ferryrsvp",
   // Slices are published as @ferryrsvp/web-<name>. slicePrefix lets
   // resolveRoute map a URL segment ("/booking") to the conventional specifier
@@ -186,6 +186,6 @@ export {
   f as apiDefines,
   x as createExternalMatcher,
   j as createImportMap,
-  h as manifest,
+  v as manifest,
   y as resolveEnvironment
 };

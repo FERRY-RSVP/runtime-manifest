@@ -4,6 +4,7 @@ export declare const manifest: {
     assetsOrigin: string;
     exactImports: {
         "@esm.sh/react": string;
+        "@esm.sh/react-dom": string;
         "@esm.sh/react-dom/client": string;
         "@esm.sh/react-router": string;
         "@esm.sh/react-router-dom": string;

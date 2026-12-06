@@ -3,7 +3,7 @@
   "ferryrsvp": {
     "policy": "manifest"
   },
-  "version": "3.2.0",
+  "version": "3.2.1",
   "description": "Ferry RSVP runtime-composition manifest (rmc-toolkit) — single source of truth for the import map.",
   "type": "module",
   "sideEffects": false,
@@ -30,7 +30,7 @@
     "validate": "vitest run test/manifest-validation.test.ts"
   },
   "dependencies": {
-    "@rmc-toolkit/core": "^0.5.2"
+    "@rmc-toolkit/core": "^0.8.0"
   },
   "devDependencies": {
     "@types/node": "^24.0.4",

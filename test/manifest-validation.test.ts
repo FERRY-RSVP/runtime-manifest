@@ -4,7 +4,7 @@ import { manifest } from "../src/manifest.js";
 
 // CI guard: a malformed exactImports URL (including a per-environment
 // override) must fail here, at build time, instead of surfacing as a dynamic
-// import failure in the browser. rmc-toolkit 0.5.2's validateManifest checks
+// import failure in the browser. rmc-toolkit's validateManifest checks
 // that every entry resolves to an absolute HTTP(S) URL.
 
 describe("validateManifest(manifest)", () => {
