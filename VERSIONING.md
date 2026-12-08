@@ -30,11 +30,19 @@ therefore MINOR, never MAJOR.**
 |---|---|---|
 | **PATCH** (`1.5.0→1.5.1`) | No import-map change (docs, tooling) | Yes |
 | **MINOR** (`1.5.0→1.6.0`) | **Additive only** — a new `@ferryrsvp/*` slice or a new esm.sh leaf entry. Never removes, renames, or repoints an existing specifier. | Yes |
-| **MAJOR** (`1.x→2.0.0`) | Removes/renames a specifier, repoints a slice origin/path incompatibly, **or bumps a shared esm.sh singleton version** (react, react-hook-form, zustand, @radix-ui/themes, …) | **No — opt-in** |
+| **MAJOR** (`1.x→2.0.0`) | Removes/renames a specifier, repoints a slice origin/path incompatibly, **bumps a shared esm.sh singleton version** (react, react-hook-form, zustand, @radix-ui/themes, …), **or bumps the re-exported `@rmc-toolkit` line** when its build-time behavior changes | **No — opt-in** |
 
 **Invariant:** within a major, every release is backwards compatible. A shared
 esm.sh dependency version bump is a **major** change — it's a site-wide singleton
 and can break a slice built against the old version even if no slice code changed.
+
+The manifest re-exports `@rmc-toolkit/core` helpers (`createImportMap`,
+`createExternalMatcher`), so the toolkit's build-time behavior reaches consumers
+through this package even when the import map is byte-identical. A toolkit line
+bump that changes that behavior is therefore **major**: `v4.0.0` moves the
+manifest onto the rmc-toolkit **0.9** line (whose `createExternalMatcher` now
+validates and fails a build on near-miss imports), so consumers adopt it by
+re-pinning to `#v4`, not automatically.
 
 ## How consumers pin
 
