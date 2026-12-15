@@ -131,4 +131,9 @@ function p(e) {
 function m(e) {
 	return Object.fromEntries(Object.entries(f[e]).map(([e, t]) => [`import.meta.env.VITE_API_${e.toUpperCase()}`, JSON.stringify(t)]));
 }
-export { f as apiBaseUrls, m as apiDefines, e as createExternalMatcher, t as createImportMap, l as manifest, p as resolveEnvironment };
+// src/rendered.ts
+var h = Object.freeze(["discovery"]);
+function g(e) {
+	return h.includes(e) ? `${l.namespace}/${l.slicePrefix ?? ""}${e}` : null;
+}
+export { f as apiBaseUrls, m as apiDefines, e as createExternalMatcher, t as createImportMap, l as manifest, h as renderedSegments, g as renderedSliceFor, p as resolveEnvironment };

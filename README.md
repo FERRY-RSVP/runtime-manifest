@@ -11,6 +11,14 @@ import { manifest, createImportMap } from "@ferryrsvp/runtime-manifest";
 const importMap = createImportMap(manifest, { environment: "production" });
 ```
 
+### Rendered segments
+
+`renderedSegments` (currently `["discovery"]`) lists the URL segments whose
+pages are rendered at build time by the slice that owns them and composed into
+the shell at the edge; `renderedSliceFor(segment)` names that slice
+(`@ferryrsvp/web-discovery`). web-static routes exactly these paths to its
+edge Function. See the [design](https://github.com/FERRY-RSVP/web-discovery/blob/main/docs/superpowers/specs/2026-12-15-slice-ssr-edge-composition-design.md).
+
 ## Consumption model
 
 - **Host (web-static)** consumes the full manifest to generate the import map.
